@@ -1,0 +1,30 @@
+/* =========================================================
+   style.css — Part 1: Bucket List Banner
+   ========================================================= */
+
+/* Banner gradient background */
+.banner {
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 60%, #a855f7 100%);
+  color: #ffffff;
+}
+
+/* List items inside the banner */
+#itemList li {
+  padding: 2px 0;
+  transition: font-family 0.3s, font-weight 0.2s;
+}
+
+/* Font option A (default) */
+#itemList.font-a li {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Font option B (alternate) */
+#itemList.font-b li {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* Bold state */
+#itemList.is-bold li {
+  font-weight: 700;
+}

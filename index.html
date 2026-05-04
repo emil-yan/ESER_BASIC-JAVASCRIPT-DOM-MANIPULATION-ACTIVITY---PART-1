@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Page metadata -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bucket List Banner</title>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font for banner heading -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="min-h-screen bg-slate-100 flex flex-col items-center py-10 px-4">
+
+  <!-- ===== BANNER ===== -->
+  <div id="banner" class="banner w-full max-w-2xl rounded-2xl shadow-xl p-8 mb-8">
+    <h1 class="text-3xl font-bold mb-1 tracking-tight" style="font-family:'Playfair Display',serif;">
+      Things I Want to Explore in My Lifetime
+    </h1>
+    <p class="text-sm opacity-70 mb-6">Lucky Christian Z. Eser · UCOS 3-2</p>
+
+    <!-- List of items (populated by JS) -->
+    <ul id="itemList" class="list-disc list-inside space-y-1 text-lg"></ul>
+  </div>
+
+  <!-- ===== CONTROLS ===== -->
+  <div class="w-full max-w-2xl bg-white rounded-2xl shadow p-6 space-y-4">
+
+    <!-- Input + Add button -->
+    <div class="flex gap-2">
+      <input
+        id="newItemInput"
+        type="text"
+        placeholder="Add something to explore..."
+        class="flex-1 border border-slate-300 rounded-lg px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-400"
+      />
+      <!-- Button: adds new list item from the input field -->
+      <button
+        id="addBtn"
+        onclick="addItem()"
+        class="bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2 rounded-lg transition"
+      >
+        Add Item
+      </button>
+    </div>
+
+    <!-- Button row -->
+    <div class="flex flex-wrap gap-3">
+      <!-- Button: toggles font family of all list items -->
+      <button
+        id="fontBtn"
+        onclick="changeFont()"
+        class="bg-emerald-500 hover:bg-emerald-600 text-white text-sm font-semibold px-5 py-2 rounded-lg transition"
+      >
+        Change Font
+      </button>
+
+      <!-- Button: toggles bold styling of all list items -->
+      <button
+        id="boldBtn"
+        onclick="toggleBold()"
+        class="bg-amber-500 hover:bg-amber-600 text-white text-sm font-semibold px-5 py-2 rounded-lg transition"
+      >
+        Toggle Bold
+      </button>
+    </div>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
